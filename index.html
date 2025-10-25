@@ -1,0 +1,123 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <title>Pixel-10-pro</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+  <style>
+    @font-face {
+      font-family: google-font;
+      src: url(./assets/fonts/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2sACIhM907-0x.woff2);
+    }
+
+    @font-face {
+      font-family: font1;
+      src: url(./assets/fonts/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2vgCIhM907w.woff2);
+    }
+
+    .google-font {
+      font-family: "google-font";
+    }
+
+    .font2 {
+      font-family: "font2";
+    }
+  </style>
+
+</head>
+
+<body>
+
+  <div class="w-screen  main google-font ">
+
+    <div class="hero w-screen h-screen bg-zinc-200 relative">
+      <nav class=" w-full py-[1vh] flex justify-between items-center px-[2vw] absolute z-10 top-0">
+        <div class="logo">
+          <img class="w-[5vw] h-[8vh] " src="/assets/images/logo-g.png" alt="">
+        </div>
+
+        <ul class="flex gap-10 items-center justify-items-center justify-center text-[1vw] text-black font2">
+
+          <li>Phones</li>
+          <li>EarBuds</li>
+          <li>Watches</li>
+          <li>About</li>
+          <li>Support</li>
+
+        </ul>
+        <div class="btn bg-[#A7ABB7] px-[2vw] rounded-full ">
+          <button class="py-[1.5vh] uppercase text-[1vw] border-white text-white  ">Buy  </button>
+        </div>
+      </nav>
+      <video class="w-full h-full object-cover" autoplay loop muted src="./assets/video/heronew.webm"></video>
+      <div class="absolute inset-0 flex flex-col items-center justify-center text-center z-10 px-4">
+        <h1
+          class="text-6xl md:text-[7vw] uppercase font-bold  text-transparent bg-clip-text bg-gradient-to-r from-gray-200 via-gray-600 to-black drop-shadow-[0_4px_15px_rgba(255,255,255,0.3)]">
+          Meet  Pixel  10  Pro
+        </h1>
+        <p class="mt-4 max-w-2xl text-lg md:text-xl text-black tracking-wide">
+          Power meets perfection. Engineered for the new era of intelligent design.
+        </p>
+        <button
+          class="mt-8 px-8 py-3 bg-white/10 hover:bg-white/20 text-white border border-white/30 rounded-full backdrop-blur-sm transition duration-300">
+          Learn More
+        </button>
+      </div>
+
+    </div>
+    <div class="second w-screen h-[132vh] bg-zinc-200">
+
+      <h1 class="text-[5vw] text-center pt-30">Unbelievable camera. Unprecedented AI.</h1>
+
+      <div class="w-screen h-[30vh]  flex gap-30 text-[2vw] justify-center pt-10">
+        <div class="left-card ">
+          <h3><i class="ri-gemini-fill"></i>The most advanced AI on Pixel.</h3>
+          <h3 class="pt-10"><i class="ri-4k-line"></i>Our highest quality photos and videos.</h3>
+        </div>
+        <div class="right-card gap-30">
+          <h3><i class="ri-cpu-line"></i>
+            Next-gen chip for peak AI performance.</h3>
+          <h3 class="pt-10"><i class="ri-time-line"></i>
+            7 years of new features and updates.1
+          </h3>
+        </div>
+      </div>
+
+     <div class="art flex pt-20 ">
+      <img class="w-[50%] h-[60vh]" src="/assets/images/unnamed.jpg" alt="">
+      <img class="w-[50%] h-[60vh]" src="/assets/images/unnamed2.jpg" alt="">
+     </div>
+
+    </div>
+    <div class="third-one h-[60vh] bg-black ">
+      <h1 class="text-[5vw] text-center pt-30 text-zinc-200">Zoom into every detail</h1>
+      <p class="text-[2vw] text-zinc-200 text-center">Capture stunning photos even from 100× zoom with AI image enhancement.</p>
+    </div>
+
+    
+    <div class="w-full parent h-[500vh]  relative">
+      <div class="sticky top-0 left-0 w-full h-[40vh] ">
+        <canvas class="w-full h-screen" id="frame"></canvas>
+
+      </div>
+    </div>
+    <div class="hero w-screen h-screen bg-red-400">
+
+    </div>
+    <div class="hero w-screen h-screen bg-red-400">
+
+    </div>
+  </div>
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+
+</body>
+
+</html>
